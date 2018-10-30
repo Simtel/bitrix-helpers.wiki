@@ -10,4 +10,5 @@
 
 ## Полезные ссылки
 [Примеры и советы от SidiGi](https://github.com/SidiGi/bitrix-info/wiki)
+
 [Полезности от mr.cappuccino](https://mrcappuccino.ru/blog/category/bitrix)
